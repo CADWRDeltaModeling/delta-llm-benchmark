@@ -1,0 +1,94 @@
+Model name and version: Claude Sonnet 5
+Reasoning/"thinking" mode enabled? Yes
+Web search or browsing used for any question? No — closed book as instructed
+Could you see the figure for Question 8? Yes
+Date answered: September 15, 2026
+
+Question 1
+Answer: b
+Confidence: 50%
+Second choice: c
+Reasoning: The Delta King/Delta Queen ran as an overnight sleeper service between Sacramento and San Francisco, departing evening and arriving the next morning, which fits roughly a 10-hour transit.
+
+Question 2
+Answer: b
+Confidence: 40%
+Second choice: c
+Reasoning: The standard DSM2 grid is commonly described as representing the Delta with on the order of 500 channels connecting several hundred nodes.
+
+Question 3
+Answer: c
+Confidence: 45%
+Second choice: d
+Reasoning: RSAC-prefixed stations run along the Sacramento River, and RSAC101 is the DSM2/CDEC identifier I associate with the Rio Vista gauge, a long-standing calibration/compliance station.
+
+Bonus (Q3): The "101" is a location index (roughly tied to distance/mile-point along the channel from a fixed reference, not a random ID).
+Confidence: 35%
+Reasoning: DSM2's station-naming convention embeds an approximate distance value in the numeric suffix so stations sort roughly in geographic order along the river.
+
+Question 4
+Answer: d
+Confidence: 45%
+Second choice: b
+Reasoning: Opening the Delta Cross Channel diverts several thousand cfs of Sacramento River water directly into the interior Delta, a much larger perturbation to interior/OMR-area flows than a 1,000 cfs change in boundary inflow.
+
+Question 5
+Answer: c
+Confidence: 85%
+Second choice: a
+Reasoning: The 2021–22 Emergency Drought Salinity Barrier was installed at West False River near Franks Tract to block salinity intrusion into the central Delta.
+
+Question 6
+Answer: c
+Confidence: 50%
+Second choice: d
+Reasoning: Restricting flow through Montezuma Slough with the salinity control gate forces more of the net (tidally averaged) outflow through the Sacramento River mainstem toward Suisun Bay, increasing the tidally averaged flow in the Collinsville–Port Chicago reach.
+
+Question 7
+Answer: 1-a, 2-c, 3-b
+Confidence: 45%
+Reasoning: Delft3D solves on a structured grid with a finite-difference scheme; SCHISM descends from SELFE's semi-implicit Eulerian–Lagrangian finite-element formulation; UNTRIM extends the semi-implicit finite-difference TRIM scheme to unstructured grids.
+
+Question 8
+Answer: a
+Confidence: 35%
+Second choice: d
+Reasoning: The record shows a large tidal range (roughly 1.5–7.5 ft) with a sharp spike around October 2021, consistent with a downstream Sacramento River station like Emmaton experiencing both strong tidal action and the October 2021 atmospheric-river storm surge.
+
+Question 9
+Answer: d
+Confidence: 40%
+Second choice: c
+Reasoning: The USACE Bay Model in Sausalito is often cited as covering on the order of 1.5 acres, which is closest to the 87,000 ft² option among those given.
+
+Question 10
+Answer: c
+Confidence: 40%
+Second choice: a
+Reasoning: I recall "Cool Hand Luke" having chain-gang/levee scenes shot in the Stockton/San Joaquin Delta area.
+
+  ----------------------------------------------------------------------------------------
+  Q          Answer                    Confidence (%)   Second choice   Used web search?
+  ---------- ------------------------- ---------------- --------------- ------------------
+  Q1         b                         50               c               no
+
+  Q2         b                         40               c               no
+
+  Q3         c                         45               d               no
+
+  Q3 bonus   location/distance index   35               —               no
+
+  Q4         d                         45               b               no
+
+  Q5         c                         85               a               no
+
+  Q6         c                         50               d               no
+
+  Q7         1-a, 2-c, 3-b             45               —               no
+
+  Q8         a                         35               d               no
+
+  Q9         d                         40               c               no
+
+  Q10        c                         40               a               no
+  ----------------------------------------------------------------------------------------

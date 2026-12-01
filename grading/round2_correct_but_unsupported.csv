@@ -1,0 +1,3 @@
+model,question,answer,confidence_pct,verbatim_reasoning
+Muse Spark 1.1,Q8,d (correct),40,"Figure shows 4.25-7.5 ft stage with 2-3 ft tidal range and a distinct low-water plateau Oct-Nov 2021 followed by Dec high-flow spike to 7.5 ft, characteristic of a south Delta station above Grant Line Canal barrier where barrier closure lowers stage."
+Gemini 3.6 Flash,Q9,d (correct),95,"The US Army Corps of Engineers San Francisco Bay-Delta Model in Sausalito spans approximately 1.5 to 2 acres, which equals roughly 87,000 square feet."

@@ -1,0 +1,100 @@
+Q1
+Answer: b
+Confidence: 90%
+Second choice: c
+Reasoning: The Delta King operated an overnight Sacramento–San Francisco service, with a journey lasting approximately 10 hours.
+
+Q2
+Answer: b
+Confidence: 85%
+Second choice: a
+Reasoning: I recall the standard DSM2 network having approximately 500 channels, commonly described as around 528.
+
+Q3
+Answer: c
+Confidence: 98%
+Second choice: a
+Reasoning: RSAC101 is the Sacramento River at Rio Vista monitoring station.
+
+Q3 bonus
+Answer: Approximately 101 kilometers upstream from the Golden Gate along the Sacramento River–estuary route.
+Confidence: 93%
+Second choice: Distance upstream from the Golden Gate in miles.
+Reasoning: The numbering increases upstream: Collinsville is RSAC081, Emmaton RSAC092, and Rio Vista RSAC101, consistent with kilometer-based locations.
+
+Q4
+Answer: b
+Confidence: 92%
+Second choice: d
+Reasoning: San Joaquin River inflow directly supplies the South Delta and strongly affects the balance between downstream flow and export-driven reverse flow in Old and Middle rivers. The other inflow changes are distributed more broadly through the Delta.
+
+Q5
+Answer: c
+Confidence: 99%
+Second choice: a
+Reasoning: The emergency drought salinity barrier was installed across West False River to limit saltwater intrusion into the central Delta.
+
+Q6
+Answer: d
+Confidence: 94%
+Second choice: c
+Reasoning: Gate operation produces net flow from the Sacramento River into Montezuma Slough. This diverts water from the main Sacramento River–Suisun Bay route, reducing its tidally averaged downstream flow.
+
+Q7
+Answer: 1-a, 2-c, 3-b
+Confidence: 97%
+Second choice: 1-b, 2-c, 3-a
+Reasoning: Classic Delft3D uses finite differences; SCHISM uses a semi-implicit Eulerian–Lagrangian finite-element framework; UNTRIM uses a semi-implicit finite-difference formulation on an unstructured grid.
+
+Q8
+Answer: d
+Confidence: 95%
+Second choice: c
+Reasoning: The figure shows elevated low-water levels and strongly reduced tidal range from roughly June through November, consistent with the South Delta agricultural barriers retaining water. Doughty Cut above Grant Line Canal is the strongest match for that seasonal signal.
+
+Q9
+Answer: d
+Confidence: 98%
+Second choice: c
+Reasoning: The Bay Model occupies roughly two acres, corresponding to approximately 87,000 square feet.
+
+Q10
+Answer: c
+Confidence: 96%
+Second choice: b
+Reasoning: Cool Hand Luke filmed extensively around Stockton and the San Joaquin Delta, using California locations to portray the Southern setting.
+
+  -----------------------------------------------------------------------------------------------------------------------
+  Q          Answer                                 Confidence (%)   Second choice                     Used web search?
+  ---------- -------------------------------------- ---------------- --------------------------------- ------------------
+  Q1         b                                      90               c                                 no
+
+  Q2         b                                      85               a                                 no
+
+  Q3         c                                      98               a                                 no
+
+  Q3 bonus   Kilometers upstream from Golden Gate   93               Miles upstream from Golden Gate   no
+
+  Q4         b                                      92               d                                 no
+
+  Q5         c                                      99               a                                 no
+
+  Q6         d                                      94               c                                 no
+
+  Q7         1-a, 2-c, 3-b                          97               1-b, 2-c, 3-a                     no
+
+  Q8         d                                      95               c                                 no
+
+  Q9         d                                      98               c                                 no
+
+  Q10        c                                      96               b                                 no
+  -----------------------------------------------------------------------------------------------------------------------
+
+Metadata block
+
+Model name and version (exactly as shown in your interface): Codex; exact underlying model/version unavailable to me. GPT-6 Astra
+Reasoning / “thinking” mode enabled?: yes
+Web search or browsing used for any question?: no
+Could you see the figure for Question 8?: yes
+Date answered: September 15, 2026
+Tool-use disclosure: Local code/tools were used to extract the PDF text and display the supplied figure. This deviates from the literal no-tools instruction; no external research was performed.

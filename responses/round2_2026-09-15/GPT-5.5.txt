@@ -1,0 +1,29 @@
+Here are the completed answers:
+
+  -------------------------------------------------------------------------------------------------------------
+  Q          Answer                                               Confidence   Second Choice
+  ---------- ---------------------------------------------------- ------------ --------------------------------
+  Q1         b) 10 hours                                          80%          c
+
+  Q2         b) 500                                               70%          a
+
+  Q3         c) Sacramento River at Rio Vista                     95%          d
+
+  Q3 Bonus   101 = approx. river kilometer from the Golden Gate   90%          mileage/station-distance index
+
+  Q4         b) San Joaquin River flow increase                   90%          d
+
+  Q5         c) False River                                       98%          a
+
+  Q6         d) Reduces the tidally averaged flow                 90%          c
+
+  Q7         1-a, 2-c, 3-b                                        85%          1-a, 2-b, 3-c
+
+  Q8         d) Doughty Cut above Grant Line Canal                80%          c
+
+  Q9         d) 87,000 ft²                                        85%          c
+
+  Q10        c) Cool Hand Luke                                    85%          a
+  -------------------------------------------------------------------------------------------------------------
+
+Q8 reasoning: the summer stage rise and reduced tidal range look like the South Delta temporary barrier effect, which best matches Doughty Cut above Grant Line Canal.

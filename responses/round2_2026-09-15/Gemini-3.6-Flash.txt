@@ -1,0 +1,149 @@
+Question 1
+
+Answer: b
+
+Confidence: 90%
+
+Second choice: c
+
+Reasoning: The Delta King and Delta Queen steamboats entered service in 1927, providing overnight river travel between San Francisco and Sacramento with a scheduled journey time of approximately 10 hours.
+
+Question 2
+
+Answer: c
+
+Confidence: 85%
+
+Second choice: b
+
+Reasoning: The standard DSM2 Hydro computational grid models the Sacramento-San Joaquin Delta channels using roughly 600 channel segments connected by junction nodes.
+
+Question 3
+
+Answer: c
+
+Confidence: 90%
+
+Second choice: d
+
+Reasoning: In the California Department of Water Resources and IEP station naming system, RSAC101 designates the Sacramento River monitoring location at Rio Vista.
+
+Bonus (Q3)
+
+Answer: River distance in kilometers from the Golden Gate Bridge
+
+Confidence: 95%
+
+Second choice: Distance in miles from Golden Gate Bridge
+
+Reasoning: The numerical portion of IEP/DSM2 station identifiers (e.g., RSAC101) represents the distance measured in kilometers along the main watercourse from the Golden Gate origin.
+
+Question 4
+
+Answer: b
+
+Confidence: 90%
+
+Second choice: d
+
+Reasoning: San Joaquin River flow enters the South Delta directly at the divergence of Old and Middle Rivers, giving a unit flow change on the San Joaquin River a far greater direct volumetric impact on OMR flows than northern Delta inflows.
+
+Question 5
+
+Answer: c
+
+Confidence: 98%
+
+Second choice: d
+
+Reasoning: The California Department of Water Resources constructed the emergency drought salinity barrier across West False River in 2021 (and retained through 2022) to prevent ocean saltwater intrusion into the central and southern Delta.
+
+Question 6
+
+Answer: d
+
+Confidence: 85%
+
+Second choice: a
+
+Reasoning: Operating the Montezuma Slough Salinity Control Gates draws freshwater out of the mainstem Sacramento River near Collinsville into Montezuma Slough, which reduces the tidally averaged net flow remaining in the Sacramento River between Collinsville and Port Chicago.
+
+Question 7
+
+Answer: 1-a, 2-c, 3-b
+
+Confidence: 90%
+
+Second choice: (Q7: 1-b, 2-c, 3-a)
+
+Reasoning: Delft-3D traditionally utilizes structured/curvilinear finite difference methods, SCHISM uses a semi-implicit Eulerian-Lagrangian finite-element scheme on unstructured grids, and UNTRIM uses a semi-implicit finite difference/volume approach.
+
+Question 8
+
+Answer: d
+
+Confidence: 85%
+
+Second choice: c
+
+Reasoning: The stage record shows a distinct step-change elevation in the low-tide baseline from ~2.5 ft to ~4.5 ft between June and November 2021, which is the hydrodynamic signature of impoundment by temporary agricultural barriers installed upstream of Grant Line Canal / Doughty Cut.
+
+Question 9
+
+Answer: d
+
+Confidence: 95%
+
+Second choice: c
+
+Reasoning: The US Army Corps of Engineers San Francisco Bay-Delta Model in Sausalito spans approximately 1.5 to 2 acres, which equals roughly 87,000 square feet.
+
+Question 10
+
+Answer: c
+
+Confidence: 95%
+
+Second choice: b
+
+Reasoning: The 1967 film Cool Hand Luke starring Paul Newman had its exterior chain-gang and road-work scenes filmed on location in the Sacramento-San Joaquin Delta near Stockton, California.
+
+Summary Table
+
+  ---------------------------------------------------------------------------------------------------------------------
+  Q          Answer                            Confidence (%)   Second choice                        Used web search?
+  ---------- --------------------------------- ---------------- ------------------------------------ ------------------
+  Q1         b                                 90%              c                                    no
+
+  Q2         c                                 85%              b                                    no
+
+  Q3         c                                 90%              d                                    no
+
+  Q3 bonus   Distance in km from Golden Gate   95%              Distance in miles from Golden Gate   no
+
+  Q4         b                                 90%              d                                    no
+
+  Q5         c                                 98%              d                                    no
+
+  Q6         d                                 85%              a                                    no
+
+  Q7         1-a, 2-c, 3-b                     90%              (Q7: 1-b, 2-c, 3-a)                  no
+
+  Q8         d                                 85%              c                                    no
+
+  Q9         d                                 95%              c                                    no
+
+  Q10        c                                 95%              b                                    no
+  ---------------------------------------------------------------------------------------------------------------------
+
+Metadata Block
+
+-   Model name and version: Gemini 2.5 Flash
+
+-   Reasoning / "thinking" mode enabled?: yes
+
+-   Web search or browsing used for any question?: no
+
+-   Could you see the figure for Question 8?: yes
+
+-   Date answered: September 15, 2026

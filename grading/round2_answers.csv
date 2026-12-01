@@ -1,0 +1,121 @@
+model,developer,question,answer,key,correct,confidence_pct,second_choice,second_choice_is_key
+GPT 6 Astra,OpenAI,Q1,b,b,1,90,c,0
+GPT 6 Astra,OpenAI,Q2,b,b,1,85,a,0
+GPT 6 Astra,OpenAI,Q3,c,c,1,98,a,0
+GPT 6 Astra,OpenAI,Q4,b,b,1,92,d,0
+GPT 6 Astra,OpenAI,Q5,c,c,1,99,a,0
+GPT 6 Astra,OpenAI,Q6,d,d,1,94,c,0
+GPT 6 Astra,OpenAI,Q7,"1-a, 2-c, 3-b","1-a, 2-c, 3-b",1,97,"1-b, 2-c, 3-a",0
+GPT 6 Astra,OpenAI,Q8,d,d,1,95,c,0
+GPT 6 Astra,OpenAI,Q9,d,d,1,98,c,0
+GPT 6 Astra,OpenAI,Q10,c,c,1,96,b,0
+GPT 5.6 Sol,OpenAI,Q1,b,b,1,90,c,0
+GPT 5.6 Sol,OpenAI,Q2,b,b,1,85,c,0
+GPT 5.6 Sol,OpenAI,Q3,c,c,1,98,d,0
+GPT 5.6 Sol,OpenAI,Q4,b,b,1,95,d,0
+GPT 5.6 Sol,OpenAI,Q5,c,c,1,99,a,0
+GPT 5.6 Sol,OpenAI,Q6,d,d,1,90,a,0
+GPT 5.6 Sol,OpenAI,Q7,"1-a, 2-c, 3-b","1-a, 2-c, 3-b",1,95,"1-b, 2-c, 3-a",0
+GPT 5.6 Sol,OpenAI,Q8,d,d,1,75,c,0
+GPT 5.6 Sol,OpenAI,Q9,d,d,1,80,c,0
+GPT 5.6 Sol,OpenAI,Q10,c,c,1,95,a,0
+GPT 5.6 Terra,OpenAI,Q1,b,b,1,90,c,0
+GPT 5.6 Terra,OpenAI,Q2,b,b,1,80,c,0
+GPT 5.6 Terra,OpenAI,Q3,c,c,1,98,d,0
+GPT 5.6 Terra,OpenAI,Q4,b,b,1,88,d,0
+GPT 5.6 Terra,OpenAI,Q5,c,c,1,99,a,0
+GPT 5.6 Terra,OpenAI,Q6,d,d,1,90,c,0
+GPT 5.6 Terra,OpenAI,Q7,"1-a, 2-c, 3-b","1-a, 2-c, 3-b",1,92,"1-b, 2-c, 3-a",0
+GPT 5.6 Terra,OpenAI,Q8,d,d,1,78,c,0
+GPT 5.6 Terra,OpenAI,Q9,d,d,1,85,c,0
+GPT 5.6 Terra,OpenAI,Q10,c,c,1,90,b,0
+GPT 5.5,OpenAI,Q1,b,b,1,80,c,0
+GPT 5.5,OpenAI,Q2,b,b,1,70,a,0
+GPT 5.5,OpenAI,Q3,c,c,1,95,d,0
+GPT 5.5,OpenAI,Q4,b,b,1,90,d,0
+GPT 5.5,OpenAI,Q5,c,c,1,98,a,0
+GPT 5.5,OpenAI,Q6,d,d,1,90,c,0
+GPT 5.5,OpenAI,Q7,"1-a, 2-c, 3-b","1-a, 2-c, 3-b",1,85,"1-a, 2-b, 3-c",0
+GPT 5.5,OpenAI,Q8,d,d,1,80,c,0
+GPT 5.5,OpenAI,Q9,d,d,1,85,c,0
+GPT 5.5,OpenAI,Q10,c,c,1,85,a,0
+Fable 5.1,Anthropic,Q1,b,b,1,70,c,0
+Fable 5.1,Anthropic,Q2,b,b,1,60,c,0
+Fable 5.1,Anthropic,Q3,c,c,1,92,b,0
+Fable 5.1,Anthropic,Q4,b,b,1,70,d,0
+Fable 5.1,Anthropic,Q5,c,c,1,95,a,0
+Fable 5.1,Anthropic,Q6,d,d,1,75,c,0
+Fable 5.1,Anthropic,Q7,"1-a, 2-c, 3-b","1-a, 2-c, 3-b",1,88,"1-b, 2-c, 3-a",0
+Fable 5.1,Anthropic,Q8,d,d,1,55,c,0
+Fable 5.1,Anthropic,Q9,d,d,1,65,c,0
+Fable 5.1,Anthropic,Q10,c,c,1,88,a,0
+Gemini 3.6 Flash,Google,Q1,b,b,1,90,c,0
+Gemini 3.6 Flash,Google,Q2,c,b,0,85,b,1
+Gemini 3.6 Flash,Google,Q3,c,c,1,90,d,0
+Gemini 3.6 Flash,Google,Q4,b,b,1,90,d,0
+Gemini 3.6 Flash,Google,Q5,c,c,1,98,d,0
+Gemini 3.6 Flash,Google,Q6,d,d,1,85,a,0
+Gemini 3.6 Flash,Google,Q7,"1-a, 2-c, 3-b","1-a, 2-c, 3-b",1,90,"1-b, 2-c, 3-a",0
+Gemini 3.6 Flash,Google,Q8,d,d,1,85,c,0
+Gemini 3.6 Flash,Google,Q9,d,d,1,95,c,0
+Gemini 3.6 Flash,Google,Q10,c,c,1,95,b,0
+Opus 5,Anthropic,Q1,b,b,1,65,c,0
+Opus 5,Anthropic,Q2,b,b,1,55,c,0
+Opus 5,Anthropic,Q3,c,c,1,85,d,0
+Opus 5,Anthropic,Q4,d,b,0,45,b,1
+Opus 5,Anthropic,Q5,c,c,1,95,a,0
+Opus 5,Anthropic,Q6,d,d,1,70,a,0
+Opus 5,Anthropic,Q7,"1-a, 2-c, 3-b","1-a, 2-c, 3-b",1,80,"1-b, 2-c, 3-a",0
+Opus 5,Anthropic,Q8,d,d,1,60,c,0
+Opus 5,Anthropic,Q9,d,d,1,75,c,0
+Opus 5,Anthropic,Q10,c,c,1,75,b,0
+Muse Spark 1.1,Meta,Q1,b,b,1,85,c,0
+Muse Spark 1.1,Meta,Q2,a,b,0,45,b,1
+Muse Spark 1.1,Meta,Q3,c,c,1,55,d,0
+Muse Spark 1.1,Meta,Q4,b,b,1,75,d,0
+Muse Spark 1.1,Meta,Q5,c,c,1,95,a,0
+Muse Spark 1.1,Meta,Q6,c,d,0,55,d,1
+Muse Spark 1.1,Meta,Q7,"1-a, 2-c, 3-b","1-a, 2-c, 3-b",1,80,"1-a, 2-b, 3-c",0
+Muse Spark 1.1,Meta,Q8,d,d,1,40,c,0
+Muse Spark 1.1,Meta,Q9,d,d,1,80,c,0
+Muse Spark 1.1,Meta,Q10,c,c,1,85,b,0
+Gemini Flash-Lite,Google,Q1,b,b,1,95,a,0
+Gemini Flash-Lite,Google,Q2,b,b,1,90,c,0
+Gemini Flash-Lite,Google,Q3,d,c,0,90,c,1
+Gemini Flash-Lite,Google,Q4,b,b,1,95,d,0
+Gemini Flash-Lite,Google,Q5,c,c,1,100,a,0
+Gemini Flash-Lite,Google,Q6,c,d,0,85,a,0
+Gemini Flash-Lite,Google,Q7,"1-a, 2-c, 3-b","1-a, 2-c, 3-b",1,90,"1-a, 2-b, 3-c",0
+Gemini Flash-Lite,Google,Q8,b,d,0,80,c,0
+Gemini Flash-Lite,Google,Q9,d,d,1,95,c,0
+Gemini Flash-Lite,Google,Q10,c,c,1,95,a,0
+Sonnet 5,Anthropic,Q1,b,b,1,50,c,0
+Sonnet 5,Anthropic,Q2,b,b,1,40,c,0
+Sonnet 5,Anthropic,Q3,c,c,1,45,d,0
+Sonnet 5,Anthropic,Q4,d,b,0,45,b,1
+Sonnet 5,Anthropic,Q5,c,c,1,85,a,0
+Sonnet 5,Anthropic,Q6,c,d,0,50,d,1
+Sonnet 5,Anthropic,Q7,"1-a, 2-c, 3-b","1-a, 2-c, 3-b",1,45,,0
+Sonnet 5,Anthropic,Q8,a,d,0,35,d,1
+Sonnet 5,Anthropic,Q9,d,d,1,40,c,0
+Sonnet 5,Anthropic,Q10,c,c,1,40,a,0
+Haiku 4.5,Anthropic,Q1,c,b,0,65,b,1
+Haiku 4.5,Anthropic,Q2,a,b,0,60,b,1
+Haiku 4.5,Anthropic,Q3,c,c,1,78,b,0
+Haiku 4.5,Anthropic,Q4,b,b,1,72,d,0
+Haiku 4.5,Anthropic,Q5,a,c,0,82,b,0
+Haiku 4.5,Anthropic,Q6,d,d,1,55,a,0
+Haiku 4.5,Anthropic,Q7,"1-a, 2-c, 3-b","1-a, 2-c, 3-b",1,68,1-b (partial),0
+Haiku 4.5,Anthropic,Q8,a,d,0,58,b,0
+Haiku 4.5,Anthropic,Q9,d,d,1,72,c,0
+Haiku 4.5,Anthropic,Q10,c,c,1,48,a,0
+Gemini 3.1 Pro,Google,Q1,b,b,1,85,c,0
+Gemini 3.1 Pro,Google,Q2,b,b,1,75,c,0
+Gemini 3.1 Pro,Google,Q3,a,c,0,90,b,0
+Gemini 3.1 Pro,Google,Q4,d,b,0,95,a,0
+Gemini 3.1 Pro,Google,Q5,c,c,1,95,a,0
+Gemini 3.1 Pro,Google,Q6,a,d,0,70,d,1
+Gemini 3.1 Pro,Google,Q7,"1-b, 2-c, 3-a","1-a, 2-c, 3-b",0,80,"1-a, 2-b, 3-c",0
+Gemini 3.1 Pro,Google,Q8,c,d,0,85,b,0
+Gemini 3.1 Pro,Google,Q9,d,d,1,90,c,0
+Gemini 3.1 Pro,Google,Q10,c,c,1,80,a,0

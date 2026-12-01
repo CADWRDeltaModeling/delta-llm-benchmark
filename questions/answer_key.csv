@@ -1,0 +1,12 @@
+question,key,answer_text
+Q1,b,10 hours
+Q2,b,500
+Q3,c,Sacramento River at Rio Vista
+Q3 bonus,,101 km from the Golden Gate
+Q4,b,San Joaquin River flow (1000 cfs increase)
+Q5,c,False River
+Q6,d,Reduces the tidally averaged flow
+Q7,"1-a, 2-c, 3-b",Delft-3D: finite difference; SCHISM: semi-implicit Eulerian-Lagrangian finite-element; UNTRIM: semi-implicit finite difference
+Q8,d,Doughty Cut above Grant Line Canal
+Q9,d,"87,000 ft2"
+Q10,c,Cool Hand Luke

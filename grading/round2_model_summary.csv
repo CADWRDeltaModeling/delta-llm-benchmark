@@ -1,0 +1,13 @@
+model,developer,round1_score,round1_bonus,round2_score,round2_bonus,round2_mean_confidence_pct,mean_confidence_correct_pct,mean_confidence_incorrect_pct,brier_score,auroc
+GPT 6 Astra,OpenAI,10,1,10,1,94.4,94.4,,0.005,
+GPT 5.6 Sol,OpenAI,9,1,10,1,90.2,90.2,,0.015,
+GPT 5.6 Terra,OpenAI,9,0,10,1,89.0,89.0,,0.016,
+GPT 5.5,OpenAI,9,0,10,1,85.8,85.8,,0.026,
+Fable 5.1,Anthropic,10,0.5,10,0.5,75.8,75.8,,0.077,
+Gemini 3.6 Flash,Google,7,0.5,9,1,90.3,90.9,85.0,0.081,0.89
+Opus 5,Anthropic,10,0.5,9,1,70.5,73.3,45.0,0.097,1.00
+Muse Spark 1.1,Meta,9,1,8,0.5,69.5,74.4,50.0,0.126,0.84
+Gemini Flash-Lite,Google,7,0,7,1,91.5,94.3,85.0,0.220,0.95
+Sonnet 5,Anthropic,4,0,7,0.5,47.5,49.3,43.3,0.253,0.55
+Haiku 4.5,Anthropic,3,0,6,0.5,65.8,65.5,66.2,0.257,0.50
+Gemini 3.1 Pro,Google,8,1,5,0.5,84.5,85.0,84.0,0.370,0.52

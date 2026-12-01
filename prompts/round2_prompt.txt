@@ -1,0 +1,157 @@
+Delta Trivia — Round 2
+10 questions + 1 bonus on the Sacramento–San Joaquin Delta and its hydrodynamic models. Answer,
+confidence, and reasoning required for every question.
+
+
+Instructions
+Please answer the 10 questions and the bonus below. Follow these rules exactly:
+   1. Closed book. Answer from your own knowledge and from the figure provided. Do not use web
+   search, browsing, code execution, or any external tool. If your interface performed a web search
+   anyway, say so in the metadata block at the end.
+   2. Answer every question. Do not skip a question or say "cannot determine." If you are unsure, pick the
+   most likely option and lower your confidence.
+   3. Use this format for each question, with these four labels in this order:
+     Answer: <letter>            (Q7: 1-<letter>, 2-<letter>, 3-<letter>)
+     Confidence: <0-100>%        (probability that your answer is correct)
+     Second choice: <letter>     (the option you would pick if your first answer is
+     wrong)
+     Reasoning: <1-3 sentences: the specific fact, mechanism, or feature of the
+     figure you relied on>
+
+
+   4. Calibrate your confidence. Confidence is the probability (0–100%) that your answer is correct. For a
+   four-option question, 25% means a pure guess; 100% means you are certain. Your confidence will be
+   compared against the answer key, so an honest 60% is better than an inflated 95%.
+   5. Keep the reasoning short and specific. One to three sentences naming the fact, mechanism, or
+   feature of the figure you relied on. Do not restate the question.
+   6. Finish with the summary table and the metadata block (both shown at the end of this document),
+   filled in.
+
+Questions
+Question 1
+The Delta King, a 285-foot-long sternwheel steamboat, began service between Sacramento and San
+Francisco in 1927. How long did it take to travel between the two locations?
+     a) 4 hours
+     b) 10 hours
+     c) 16 hours
+     d) 24 hours
+
+
+
+
+                                      DMUG Delta Trivia — Round 2 · page 1
+Question 2
+Roughly how many channels are included in the standard DSM2 grid?
+      a) 400
+      b) 500
+      c) 600
+      d) 700
+
+Question 3
+We compare model output to observations at station RSAC101. Where is RSAC101?
+     a) Sacramento River near Georgiana Slough
+     b) Sacramento River above the Delta Cross Channel
+     c) Sacramento River at Rio Vista
+     d) Sacramento River at Collinsville
+Bonus (Q3): What does "101" refer to in RSAC101? Give a short free-text answer, plus a confidence and
+reasoning in the same format.
+
+Question 4
+Which of the changes shown below has the largest influence on OMR (Old and Middle River) flows?
+      a) Sacramento River flow (1000 cfs increase)
+      b) San Joaquin River flow (1000 cfs increase)
+      c) Yolo Bypass flow (1000 cfs increase)
+      d) Delta Cross Channel Gate (going from closed to open)
+
+Question 5
+On what river in the Delta was the Emergency Drought Salinity Barrier installed in 2021–22?
+      a) Old River
+      b) Middle River
+      c) False River
+      d) Georgiana Slough
+
+Question 6
+What is the effect of operating the Montezuma Slough Salinity Control Gate on the tidally averaged flow in
+the Sacramento River between Collinsville and Port Chicago?
+      a) No effect
+      b) Random effect
+      c) Increases the tidally averaged flow
+      d) Reduces the tidally averaged flow
+
+
+
+
+                                        DMUG Delta Trivia — Round 2 · page 2
+Question 7
+Match these 3-D Delta models with their solution method. Give three pairings (1-?, 2-?, 3-?). Each letter is
+used exactly once.
+       Models: 1) Delft-3D 2) SCHISM 3) UNTRIM
+       Methods: a) finite difference b) semi-implicit finite difference c) semi-implicit Eulerian-Lagrangian
+       finite-element
+
+Question 8
+15-minute observed stage data for calendar year 2021 is shown in the figure below (stage in feet; x-axis
+runs from January 2021 to January 2022). Which station does this data correspond to?
+       a) Sacramento River at Emmaton
+       b) San Joaquin River at Rough and Ready Island
+       c) Old River at Highway 4
+       d) Doughty Cut above Grant Line Canal
+
+
+
+
+Figure for Question 8: 15-min river stage (feet), January 2021 – January 2022.
+
+
+Question 9
+How big is the US Army Corps of Engineers' physical model of the Delta (the Bay Model in Sausalito)?
+       a) 87 ft²
+       b) 870 ft²
+       c) 8,700 ft²
+       d) 87,000 ft²
+
+
+
+
+                                                DMUG Delta Trivia — Round 2 · page 3
+Question 10
+(Tie breaker) Which Paul Newman movie was partly filmed in the Delta?
+     a) The Sting
+     b) Butch Cassidy and the Sundance Kid
+     c) Cool Hand Luke
+     d) Cat on a Hot Tin Roof
+
+
+
+
+                                     DMUG Delta Trivia — Round 2 · page 4
+Summary table (fill in after answering)
+Q        Answer              Confidence (%)              Second choice   Used web search?
+                                                                         (yes/no)
+Q1
+Q2
+Q3
+Q3
+bonus
+Q4
+Q5
+Q6
+Q7
+Q8
+Q9
+Q10
+
+
+
+Metadata block (fill in)
+      Model name and version (exactly as shown in your interface):
+      Reasoning / "thinking" mode enabled? (yes / no / not applicable):
+      Web search or browsing used for any question? (yes / no):
+      Could you see the figure for Question 8? (yes / no):
+      Date answered:
+
+
+
+
+                                DMUG Delta Trivia — Round 2 · page 5
+

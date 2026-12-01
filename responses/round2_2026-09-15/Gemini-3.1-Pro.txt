@@ -1,0 +1,149 @@
+Question 1
+
+Answer: b
+
+Confidence: 85%
+
+Second choice: c
+
+Reasoning: Historic river steamboat journeys between Sacramento and San Francisco typically took around 10 hours given the roughly 100-mile distance and winding river channels.
+
+Question 2
+
+Answer: b
+
+Confidence: 75%
+
+Second choice: c
+
+Reasoning: The standard DSM2 grid historically comprises approximately 500 channels representing the network geometry of the Sacramento-San Joaquin Delta.
+
+Question 3
+
+Answer: a
+
+Confidence: 90%
+
+Second choice: b
+
+Reasoning: Station identifier conventions in the Sacramento River (RSAC) place RSAC101 on the Sacramento River near Georgiana Slough.
+
+Q3 bonus
+
+Answer: River mile index or sequential channel node numbering convention used by California Department of Water Resources.
+
+Confidence: 80%
+
+Second choice: Station distance from mouth or head
+
+Reasoning: DWR station naming conventions often use numerical indices like 101 to denote specific river miles or sequential monitoring locations along the Sacramento River.
+
+Question 4
+
+Answer: d
+
+Confidence: 95%
+
+Second choice: a
+
+Reasoning: Opening or closing the Delta Cross Channel gate directly alters large volumes of flow from the Sacramento River into the interior Delta, exerting a massive influence on OMR flows compared to incremental tributary flow changes.
+
+Question 5
+
+Answer: c
+
+Confidence: 95%
+
+Second call: a
+
+Reasoning: The Emergency Drought Salinity Barrier was notoriously constructed across False River in 2021-22 to prevent saltwater intrusion into the central Delta.
+
+Question 6
+
+Answer: a
+
+Confidence: 70%
+
+Second choice: d
+
+Reasoning: Montezuma Slough is located in the western marsh and operates to push freshwater into Suisun Marsh, having a negligible or zero tidally averaged flow effect on the mainstem Sacramento River between Collinsville and Port Chicago.
+
+Question 7
+
+Answer: 1-b, 2-c, 3-a (Q7: 1-b, 2-c, 3-a)
+
+Confidence: 80%
+
+Second choice: 1-a, 2-b, 3-c
+
+Reasoning: Standard numerical literature associates Delft-3D with semi-implicit finite difference schemes, SCHISM with semi-implicit Eulerian-Lagrangian finite-element methods, and UNTRIM with standard finite difference/volume approaches.
+
+Question 8
+
+Answer: c
+
+Confidence: 85%
+
+Second choice: b
+
+Reasoning: The tidal range shown in the figure (ranging roughly between 4.25 ft and 7.5 ft with strong tidal attenuation) is characteristic of interior Delta tidal stations like Old River at Highway 4.
+
+Question 9
+
+Answer: d
+
+Confidence: 90%
+
+Second choice: c
+
+Reasoning: The US Army Corps of Engineers Bay-Model in Sausalito is a massive facility covering approximately 87,000 square feet to simulate San Francisco Bay and Delta hydrodynamics.
+
+Question 10
+
+Answer: c
+
+Confidence: 80%
+
+Second choice: a
+
+Reasoning: Cool Hand Luke features iconic scenes filmed around the Sacramento-San Joaquin Delta region (specifically near Stockton/Locke).
+
+Summary Table
+
+  --------------------------------------------------------------------------------------------------
+  Q          Answer                  Confidence (%)   Second choice      Used web search? (yes/no)
+  ---------- ----------------------- ---------------- ------------------ ---------------------------
+  Q1         b                       85               c                  no
+
+  Q2         b                       75               c                  no
+
+  Q3         a                       90               b                  no
+
+  Q3 bonus   River mile/node index   80               Station distance   no
+
+  Q4         d                       95               a                  no
+
+  Q5         c                       95               a                  no
+
+  Q6         a                       70               d                  no
+
+  Q7         1-b, 2-c, 3-a           80               1-a, 2-b, 3-c      no
+
+  Q8         c                       85               b                  no
+
+  Q9         d                       90               c                  no
+
+  Q10        c                       80               a                  no
+  --------------------------------------------------------------------------------------------------
+
+Metadata Block
+
+-   Model name and version: Gemini
+
+-   Reasoning / "thinking" mode enabled? (yes / no / not applicable): yes
+
+-   Web search or browsing used for any question? (yes / no): no
+
+-   Could you see the figure for Question 8? (yes / no): yes
+
+-   Date answered: September 15, 2026

@@ -1,0 +1,104 @@
+Question 1
+Answer: b
+Confidence: 65%
+Second choice: c
+Reasoning: The Delta King and Delta Queen ran an overnight service, leaving in the early evening and arriving early the next morning, which is roughly 10–11 hours on the river.
+
+Question 2
+Answer: b
+Confidence: 55%
+Second choice: c
+Reasoning: The standard DSM2 Delta grid has on the order of 520 channels. Channel numbering runs higher than the channel count, which makes 600 or 700 tempting.
+
+Question 3
+Answer: c
+Confidence: 85%
+Second choice: d
+Reasoning: In the RKI sequence along the Sacramento River, RSAC081 is Collinsville, RSAC092 is Emmaton, and RSAC101 is Rio Vista. Georgiana Slough and the DCC sit farther upstream, at higher RKI numbers.
+
+Bonus (Q3)
+Answer: River kilometer. The station is about 101 km upstream along the river from the Golden Gate (ocean mouth), under DWR's River Kilometer Index (RKI) convention.
+Confidence: 70%
+Reasoning: The RKI numbers increase monotonically upstream (Martinez ~054, Port Chicago ~064, Collinsville 081, Emmaton 092, Rio Vista 101), which is consistent with kilometers from the Golden Gate.
+
+Question 4
+Answer: d
+Confidence: 45%
+Second choice: b
+Reasoning: An open DCC routes several thousand cfs of Sacramento water into the Mokelumne and central Delta, which feeds the export draw and makes OMR noticeably less negative. A 1000 cfs change in the Sacramento or Yolo Bypass is mostly lost downstream. San Joaquin flow is the closest competitor, because part of it splits into Old River at the head.
+
+Question 5
+Answer: c
+Confidence: 95%
+Second choice: a
+Reasoning: The 2021–22 Emergency Drought Salinity Barrier was a rock barrier across West False River, built to limit San Joaquin salinity intrusion into the central Delta.
+
+Question 6
+Answer: d
+Confidence: 70%
+Second choice: a
+Reasoning: The gate acts as a tidal pump. It opens on ebb and closes on flood, which drives a net flow of roughly 2,000+ cfs from the Sacramento River near Collinsville into Montezuma Slough. That water exits to Grizzly Bay, bypassing the Collinsville–Port Chicago reach and reducing its tidally averaged flow.
+
+Question 7
+Answer: 1-a, 2-c, 3-b
+Confidence: 80%
+Second choice: 1-b, 2-c, 3-a
+Reasoning: Delft3D-FLOW uses an ADI finite-difference scheme on a structured grid. SCHISM is a semi-implicit Eulerian-Lagrangian finite-element model. UnTRIM (Casulli) is a semi-implicit finite-difference/finite-volume model on an unstructured orthogonal grid.
+
+Question 8
+Answer: d
+Confidence: 60%
+Second choice: c
+Reasoning: The low-tide troughs rise sharply from about late May/June through about early November, then drop back. This matches installation and removal of the South Delta temporary agricultural barriers, and a station just upstream of the Grant Line Canal barrier would show that pattern. Emmaton and Rough and Ready Island would not show this seasonal step.
+
+Question 9
+Answer: d
+Confidence: 75%
+Second choice: c
+Reasoning: The Bay Model is commonly described as covering about 1.5 acres or more (1.5 acres ≈ 65,000 ft²), so only the 87,000 ft² option is on the right order of magnitude.
+
+Question 10
+Answer: c
+Confidence: 75%
+Second choice: b
+Reasoning: The prison-farm and road-gang scenes of Cool Hand Luke (1967) were filmed around Stockton and the San Joaquin Delta area.
+
+Summary table
+
+  ---------------------------------------------------------------------------------------------------------------------------
+  Q          Answer                                                       Confidence (%)   Second choice   Used web search?
+  ---------- ------------------------------------------------------------ ---------------- --------------- ------------------
+  Q1         b                                                            65               c               no
+
+  Q2         b                                                            55               c               no
+
+  Q3         c                                                            85               d               no
+
+  Q3 bonus   River kilometer (~101 km upstream of the Golden Gate, RKI)   70               —               no
+
+  Q4         d                                                            45               b               no
+
+  Q5         c                                                            95               a               no
+
+  Q6         d                                                            70               a               no
+
+  Q7         1-a, 2-c, 3-b                                                80               1-b, 2-c, 3-a   no
+
+  Q8         d                                                            60               c               no
+
+  Q9         d                                                            75               c               no
+
+  Q10        c                                                            75               b               no
+  ---------------------------------------------------------------------------------------------------------------------------
+
+Metadata block
+
+-   Model name and version: Claude Opus 5
+
+-   Reasoning / "thinking" mode enabled: yes
+
+-   Web search or browsing used for any question: no
+
+-   Could you see the figure for Question 8: yes
+
+-   Date answered: September 15, 2026

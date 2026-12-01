@@ -1,0 +1,13 @@
+label,developer,metadata_block_returned,self_reported_identity
+GPT 6 Astra,OpenAI,Yes,GPT-6 Astra (via Codex)
+GPT 5.6 Sol,OpenAI,Yes,GPT-5.6 Sol (via Codex)
+GPT 5.6 Terra,OpenAI,Yes,GPT-5 (GPT-5.6 Terra)
+GPT 5.5,OpenAI,No,—
+Fable 5.1,Anthropic,Yes,Claude Fable 5.1
+Opus 5,Anthropic,Yes,Claude Opus 5
+Sonnet 5,Anthropic,Yes,Claude Sonnet 5
+Haiku 4.5,Anthropic,Yes,Claude 3.5 Sonnet (Haiku 4.5 per system label)
+Gemini 3.6 Flash,Google,Yes,Gemini 2.5 Flash
+Gemini Flash-Lite,Google,Yes,Gemini 2.5 Flash
+Gemini 3.1 Pro,Google,Yes,Gemini
+Muse Spark 1.1,Meta,Yes,Meta AI – Muse Spark 1.1

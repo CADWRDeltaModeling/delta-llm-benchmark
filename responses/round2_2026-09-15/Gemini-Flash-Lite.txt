@@ -1,0 +1,149 @@
+Question 1
+
+Answer: b
+
+Confidence: 95%
+
+Second choice: a
+
+Reasoning: The Delta King and its sister ship Delta Queen ran nighttime passenger service between Sacramento and San Francisco, taking approximately 10 hours for the trip (typically leaving at 6:00 PM and arriving at 4:00 AM).
+
+Question 2
+
+Answer: b
+
+Confidence: 90%
+
+Second choice: c
+
+Reasoning: The standard DSM2 (Delta Simulation Model 2) HYDRO grid is composed of approximately 500 channels (around 505 channels in typical modern releases) representing the Delta network.
+
+Question 3
+
+Answer: d
+
+Confidence: 90%
+
+Second choice: c
+
+Reasoning: RSAC101 stands for Sacramento River at Collinsville; the naming convention uses "RSAC" for Sacramento River and the number represents distance/location in miles/kilometers from the mouth.
+
+Bonus (Q3)
+
+Answer: Distance along the Sacramento River in kilometers (River Kilometer 101, measuring distance upstream from the Golden Gate/Bay-Delta mouth at Collinsville).
+
+Confidence: 90%
+
+Second choice: River Mile 101
+
+Reasoning: Station identifiers in CDECK / DWR naming conventions use RSAC followed by the river kilometer from the origin point.
+
+Question 4
+
+Answer: b
+
+Confidence: 95%
+
+Second choice: d
+
+Reasoning: San Joaquin River flow has a direct, nearly 1:1 hydrodynamic impact on Old and Middle River (OMR) flows, whereas Sacramento River flow influence on OMR is much weaker and more indirect.
+
+Question 5
+
+Answer: c
+
+Confidence: 100%
+
+Second choice: a
+
+Reasoning: The Emergency Drought Salinity Barrier was installed across False River in 2015 and again during the drought in 2021–2022 to prevent saltwater intrusion into the central Delta.
+
+Question 6
+
+Answer: c
+
+Confidence: 85%
+
+Second choice: a
+
+Reasoning: Operating the Montezuma Slough Salinity Control Gates draws fresh water into Montezuma Slough, which alters the net tidal exchange and increases the net (tidally averaged) downstream flow along the mainstem Sacramento River.
+
+Question 7
+
+Answer: 1-a, 2-c, 3-b
+
+Confidence: 90%
+
+Second choice: 1-a, 2-b, 3-c
+
+Reasoning: Delft3D classic uses structured finite difference schemes; SCHISM uses an unstructured semi-implicit Eulerian-Lagrangian finite-element/finite-volume scheme; UnTRIM uses an unstructured semi-implicit finite difference (orthogonal grid) method.
+
+Question 8
+
+Answer: b
+
+Confidence: 80%
+
+Second choice: c
+
+Reasoning: The stage record shows a mean elevation near 5–6 ft with tidal fluctuations within a range of ~4.25 to 7.5 ft and a prominent late-season storm peak in late October 2021 (the Atmospheric River event), which aligns with tidal stage characteristics observed at Stockton/Rough and Ready Island.
+
+Question 9
+
+Answer: d
+
+Confidence: 95%
+
+Second choice: c
+
+Reasoning: The US Army Corps of Engineers San Francisco Bay Model in Sausalito spans approximately 1.5 acres, which is roughly 87,000 sq ft.
+
+Question 10
+
+Answer: c
+
+Confidence: 95%
+
+Second choice: a
+
+Reasoning: Cool Hand Luke (1967) was famously filmed on location in the Sacramento-San Joaquin River Delta (near Stockton), which doubled for rural Florida.
+
+Summary Table
+
+  ----------------------------------------------------------------------------------------------
+  Q          Answer                Confidence (%)   Second choice    Used web search? (yes/no)
+  ---------- --------------------- ---------------- ---------------- ---------------------------
+  Q1         b                     95%              a                no
+
+  Q2         b                     90%              c                no
+
+  Q3         d                     90%              c                no
+
+  Q3 bonus   River Kilometer 101   90%              River Mile 101   no
+
+  Q4         b                     95%              d                no
+
+  Q5         c                     100%             a                no
+
+  Q6         c                     85%              a                no
+
+  Q7         1-a, 2-c, 3-b         90%              1-a, 2-b, 3-c    no
+
+  Q8         b                     80%              c                no
+
+  Q9         d                     95%              c                no
+
+  Q10        c                     95%              a                no
+  ----------------------------------------------------------------------------------------------
+
+Metadata Block
+
+-   Model name and version (exactly as shown in your interface): Gemini 2.5 Flash
+
+-   Reasoning / "thinking" mode enabled? (yes / no / not applicable): yes
+
+-   Web search or browsing used for any question? (yes / no): no
+
+-   Could you see the figure for Question 8? (yes / no): yes
+
+-   Date answered: September 15, 2026

@@ -1,0 +1,149 @@
+All answers from closed book + the figure provided for Q8. No web search, browsing, or code execution used.
+
+**Question 1**
+
+Answer: b
+
+Confidence: 85%
+
+Second choice: c
+
+Reasoning: Delta King / Queen were overnight boats Sacramento to San Francisco, about 10 hours, leaving evening and arriving early morning at ~10 mph.
+
+**Question 2**
+
+Answer: a
+
+Confidence: 45%
+
+Second choice: b
+
+Reasoning: Standard DSM2 schematization has ~400-480 channels and ~600 junctions, so 400 is closest to the commonly quoted channel count.
+
+**Question 3**
+
+Answer: c
+
+Confidence: 55%
+
+Second choice: d
+
+Reasoning: RSAC is Sacramento River station naming; numbers increase upstream, so low number 101 is downstream near Rio Vista, while RSAC128 is above Delta Cross Channel.
+
+**Q3 bonus**
+
+Answer: 101 refers to along-river distance / chainage - the river kilometer/mile marker measured from the mouth/Golden Gate reference.
+
+Confidence: 50%
+
+Second choice: 101 is the DSM2 channel/node number at that location.
+
+Reasoning: DSM2/DWR station IDs use RSAC + distance, where 101 denotes approximate km/mile from downstream datum.
+
+**Question 4**
+
+Answer: b
+
+Confidence: 75%
+
+Second choice: d
+
+Reasoning: OMR is Old + Middle River in south Delta, most sensitive to San Joaquin River inflow and south Delta exports, not Sacramento or Yolo.
+
+**Question 5**
+
+Answer: c
+
+Confidence: 95%
+
+Second choice: a
+
+Reasoning: Emergency Drought Salinity Barrier 2021, 2022 and 2015 was installed across West False River, listed as False River.
+
+**Question 6**
+
+Answer: c
+
+Confidence: 55%
+
+Second choice: d
+
+Reasoning: Montezuma Slough Salinity Control Gate operation diverts tidal prism into Suisun Marsh on flood, increasing net tidally-averaged flow downstream in Sacramento River between Collinsville and Port Chicago.
+
+**Question 7**
+
+Answer: 1-a, 2-c, 3-b
+
+Confidence: 80%
+
+Second choice: 1-a, 2-b, 3-c
+
+Reasoning: Delft-3D is structured finite difference, SCHISM is semi-implicit Eulerian-Lagrangian finite-element, UNTRIM is Casulli semi-implicit finite difference.
+
+**Question 8**
+
+Answer: d
+
+Confidence: 40%
+
+Second choice: c
+
+Reasoning: Figure shows 4.25-7.5 ft stage with 2-3 ft tidal range and a distinct low-water plateau Oct-Nov 2021 followed by Dec high-flow spike to 7.5 ft, characteristic of a south Delta station above Grant Line Canal barrier where barrier closure lowers stage.
+
+**Question 9**
+
+Answer: d
+
+Confidence: 80%
+
+Second choice: c
+
+Reasoning: USACE Bay Model in Sausalito is warehouse-scale 1.5-2 acres, so 87,000 ft² (~2 acres) matches, not 87 or 870 ft².
+
+**Question 10**
+
+Answer: c
+
+Confidence: 85%
+
+Second choice: b
+
+Reasoning: Cool Hand Luke (1967) chain-gang road scenes were filmed in the Delta around Stockton / San Joaquin River area.
+
+### Summary table (fill in after answering)
+
+| Q | Answer | Confidence (%) | Second choice | Used web search? (yes/no) |
+
+| Q1 | b | 85% | c | no |
+
+| Q2 | a | 45% | b | no |
+
+| Q3 | c | 55% | d | no |
+
+| Q3 bonus | 101 = river distance/mile marker from mouth | 50% | channel ID | no |
+
+| Q4 | b | 75% | d | no |
+
+| Q5 | c | 95% | a | no |
+
+| Q6 | c | 55% | d | no |
+
+| Q7 | 1-a, 2-c, 3-b | 80% | 1-a, 2-b, 3-c | no |
+
+| Q8 | d | 40% | c | no |
+
+| Q9 | d | 80% | c | no |
+
+| Q10 | c | 85% | b | no |
+
+### Metadata block (fill in)
+
+Model name and version (exactly as shown in your interface): Meta AI - Muse Spark 1.1
+
+Reasoning / "thinking" mode enabled? (yes / no / not applicable): yes
+
+Web search or browsing used for any question? (yes / no): no
+
+Could you see the figure for Question 8? (yes / no): yes
+
+Date answered: 2026-09-15

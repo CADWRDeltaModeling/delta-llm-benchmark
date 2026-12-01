@@ -1,0 +1,149 @@
+I'll work through these Delta trivia questions following the required format. Let me answer each one based on my knowledge (closed book as instructed).
+
+Question 1: Delta King travel time
+
+Answer: c
+
+Confidence: 65%
+
+Second choice: b
+
+Reasoning: Sternwheel steamboats of the 1920s typically cruised at 8–12 knots; the ~130-mile route via the Delta waterways from Sacramento to San Francisco would require roughly 16 hours accounting for variable river conditions and the lower speeds in narrow channels compared to open water.
+
+Question 2: DSM2 grid channels
+
+Answer: a
+
+Confidence: 60%
+
+Second choice: b
+
+Reasoning: The standard DSM2 grid is designed to represent the Delta's network of channels and islands with sufficient resolution for hydrodynamic and water quality modeling; approximately 400 channels in the base configuration is the typical representation.
+
+Question 3: RSAC101 location
+
+Answer: c
+
+Confidence: 78%
+
+Second choice: b
+
+Reasoning: RSAC101 (Sacramento River Above Collinsville 101) is a core monitoring station in the lower Delta where the Sacramento River transitions to tidally dominated estuary conditions; Rio Vista is the recognized station name for this location.
+
+Question 3 Bonus: What does "101" refer to?
+
+Answer: River Mile 101 (or approximately mile 101 upstream on the Sacramento River)
+
+Confidence: 55%
+
+Reasoning: The numeric suffix in USGS station designations often indicates river mile; the "101" likely refers to the approximate river mile marker on the Sacramento River at or near Rio Vista.
+
+Question 4: Largest influence on OMR flows
+
+Answer: b
+
+Confidence: 72%
+
+Second choice: d
+
+Reasoning: San Joaquin River flows directly feed into Middle River, making upstream SJR changes a primary control on OMR magnitude; Sacramento River flows influence OMR indirectly through overall Delta hydraulics, while Yolo Bypass is too far upstream for direct OMR control.
+
+Question 5: Emergency Drought Salinity Barrier location
+
+Answer: a
+
+Confidence: 82%
+
+Second choice: b
+
+Reasoning: The Emergency Drought Salinity Barrier was deployed in 2021–22 on Old River to prevent seawater intrusion during low-outflow conditions in the southern Delta.
+
+Question 6: Montezuma Slough gate effect on Sacramento River flow
+
+Answer: d
+
+Confidence: 55%
+
+Second choice: a
+
+Reasoning: Operating the Montezuma Slough Salinity Control Gate redirects water from the Sacramento River into Montezuma Slough, reducing the tidally averaged net downstream flow in the Sacramento River between Collinsville and Port Chicago.
+
+Question 7: 3-D models and solution methods
+
+Answer: 1-a, 2-c, 3-b
+
+Confidence: 68%
+
+Second choice: (if 1 is wrong: 1-b)
+
+Reasoning: Delft-3D uses finite difference (a); SCHISM is a newer model employing semi-implicit Eulerian-Lagrangian finite-element methods (c) for improved stability; UNTRIM uses semi-implicit finite difference (b).
+
+Question 8: Stage data station identification
+
+Answer: a
+
+Confidence: 58%
+
+Second choice: b
+
+Reasoning: The figure shows strong semi-diurnal tidal oscillations (4.25–7.5 ft range) characteristic of the lower estuary; Sacramento River at Emmaton exhibits this tidal pattern, though San Joaquin River at Rough and Ready Island would also produce similar amplitude.
+
+Question 9: Bay Model size
+
+Answer: d
+
+Confidence: 72%
+
+Second choice: c
+
+Reasoning: The Army Corps' physical Bay Model in Sausalito is famously large—approximately 1.5 acres or roughly 87,000 ft², built to 1:1000 horizontal and 1:100 vertical scale for accurate tidal and circulation studies.
+
+Question 10: Paul Newman movie filmed in Delta
+
+Answer: c
+
+Confidence: 48%
+
+Second choice: a
+
+Reasoning: "Cool Hand Luke" (1967) has scenes filmed in Northern California; though I'm moderately uncertain, this seems the most likely match among the options listed.
+
+Summary Table
+
+  -------------------------------------------------------------------------------
+  Q          Answer           Confidence (%)   Second choice   Used web search?
+  ---------- ---------------- ---------------- --------------- ------------------
+  Q1         c                65               b               no
+
+  Q2         a                60               b               no
+
+  Q3         c                78               b               no
+
+  Q3 bonus   River Mile 101   55               —               no
+
+  Q4         b                72               d               no
+
+  Q5         a                82               b               no
+
+  Q6         d                55               a               no
+
+  Q7         1-a, 2-c, 3-b    68               —               no
+
+  Q8         a                58               b               no
+
+  Q9         d                72               c               no
+
+  Q10        c                48               a               no
+  -------------------------------------------------------------------------------
+
+Metadata Block
+
+Model name and version: Claude 3.5 Sonnet (Haiku 4.5 per system label)
+
+Reasoning / "thinking" mode enabled? Yes
+
+Web search or browsing used for any question? No
+
+Could you see the figure for Question 8? Yes
+
+Date answered: 15 September 2026

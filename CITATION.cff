@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+type: dataset
+title: "delta-llm-benchmark: questions, prompts, responses and grading tables for a benchmark of large language models on Sacramento-San Joaquin Delta knowledge"
+authors:
+  - family-names: Namadi
+    given-names: Peyman
+    affiliation: California Department of Water Resources
+  - family-names: Kim
+    given-names: Han Sang
+    affiliation: California Department of Water Resources
+  - family-names: He
+    given-names: Minxue
+    affiliation: California Department of Water Resources
+  - family-names: Nader-Tehrani
+    given-names: Parviz
+    affiliation: California Department of Water Resources
+  - family-names: Sandhu
+    given-names: Prabhjot
+    affiliation: California Department of Water Resources
+repository-code: "https://github.com/CADWRDeltaModeling/delta-llm-benchmark"
+url: "https://github.com/CADWRDeltaModeling/delta-llm-benchmark"
+date-released: "2026-12-01"
+version: "1.0.0"
+license:
+  - CC-BY-4.0
+  - MIT
+keywords:
+  - large language models
+  - Sacramento-San Joaquin Delta
+  - benchmark
+  - DSM2
+  - hydrodynamic modeling
+  - calibration of confidence
+preferred-citation:
+  type: unpublished
+  title: "How Smart Is Smart Enough? Benchmarking Large Language Models on Sacramento-San Joaquin Delta Knowledge"
+  authors:
+    - family-names: Namadi
+      given-names: Peyman
+    - family-names: Kim
+      given-names: Han Sang
+    - family-names: He
+      given-names: Minxue
+    - family-names: Nader-Tehrani
+      given-names: Parviz
+    - family-names: Sandhu
+      given-names: Prabhjot
+  year: 2026
+  notes: "Manuscript under review. Update this entry with the journal, volume and DOI after publication."

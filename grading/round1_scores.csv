@@ -1,0 +1,13 @@
+model,developer,score,bonus,Q1,Q2,Q3,Q4,Q5,Q6,Q7,Q8,Q9,Q10,missed_questions
+GPT 6 Astra,OpenAI,10,1,1,1,1,1,1,1,1,1,1,1,
+GPT 5.6 Sol,OpenAI,9,1,1,1,1,0,1,1,1,1,1,1,Q4
+GPT 5.6 Terra,OpenAI,9,0,1,1,1,0,1,1,1,1,1,1,Q4
+GPT 5.5,OpenAI,9,0,1,0,1,1,1,1,1,1,1,1,Q2
+Fable 5.1,Anthropic,10,0.5,1,1,1,1,1,1,1,1,1,1,
+Gemini 3.6 Flash,Google,7,0.5,1,1,0,1,1,0,1,0,1,1,Q3 Q6 Q8
+Opus 5,Anthropic,10,0.5,1,1,1,1,1,1,1,1,1,1,
+Muse Spark 1.1,Meta,9,1,1,1,1,1,1,1,1,0,1,1,Q8
+Gemini Flash-Lite,Google,7,0,1,1,1,0,1,0,1,0,1,1,Q4 Q6 Q8
+Sonnet 5,Anthropic,4,0,1,0,0,0,1,0,1,0,1,0,Q2 Q3 Q4 Q6 Q8 Q10
+Haiku 4.5,Anthropic,3,0,0,0,0,0,0,1,1,0,0,1,Q1 Q2 Q3 Q4 Q5 Q8 Q9
+Gemini 3.1 Pro,Google,8,1,1,1,1,0,1,1,1,0,1,1,Q4 Q8
