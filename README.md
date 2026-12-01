@@ -11,7 +11,7 @@ Four models repeated Round 2 three times on 19 November 2026.
 
 This repository holds the questions, the Round 2 prompt, the model responses, and the grading tables behind the paper:
 
-> Namadi, P.; Kim, H.S.; He, M.; Nader-Tehrani, P.; Sandhu, P. *How Smart Is Smart Enough? Benchmarking Large Language Models on Sacramento–San Joaquin Delta Knowledge.* Manuscript under review, 2026.
+> Namadi, P.; Kim, H.; He, M.; Nader-Tehrani, P.; Sandhu, P. *From General Intelligence to Domain Expertise: Evaluating Large Language Models on Sacramento–San Joaquin Delta Knowledge* Manuscript under review, 2026.
 
 ## What is here
 
